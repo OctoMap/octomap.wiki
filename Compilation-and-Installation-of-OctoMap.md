@@ -32,7 +32,7 @@ cmake -DCMAKE_BUILD_TYPE=Debug ..
 ```
 in "build" or a different directory (e.g. "build-debug").
 
-After compiling, you can verify that all is working as expected by running our units tests with ``make test``.`You can install the library system-wide with ``make install`` (be sure to set the correct ``CMAKE_INSTALL_PREFIX`` before).
+After compiling, you can verify that all is working as expected by running our units tests with ``make test``. You can install the library system-wide with ``make install`` (be sure to set the correct ``CMAKE_INSTALL_PREFIX`` before).
 
 ## Getting started
 
