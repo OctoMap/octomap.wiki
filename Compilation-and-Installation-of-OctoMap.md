@@ -14,10 +14,10 @@ If you want to use OctoMap in the Robot Operating System (ROS), see the [documen
 To build the OctoMap libraries, you need a current version of GCC (tested with 4.3 - 4.6 under Ubuntu 9.04 - 12.04, 32 and 64 Bit) and cmake. The 3D viewer application requires Qt4 and OpenGL, and is based on [libQGLViewer](http://www.libqglviewer.com/). You can either install libQGLViewer as a system-wide package (libqglviewer-qt4-dev in Ubuntu), or use the version we provide in the "external" directory. If the CMake compilation can't find an installed qglviewer, it will automatically compile our supplied version and link against it. For building the GUI, you need to make sure that qmake for Qt4 is used (``qmake -v``). If yours is set to Qt3 in Ubuntu, you can change it to qmake-qt4 by running ``sudo update-alternatives --config qmake`` after installing the dependencies below.
 
 All dependencies for the library and viewer on Ubuntu can be met by running:
-``
+```
 sudo apt-get install build-essential cmake doxygen libqt4-dev \
 	libqt4-opengl-dev libqglviewer-qt4-dev
-``
+```
 Build the complete project by creating a "build" directory, changing into it and running cmake:
 ```
 mkdir build
@@ -32,7 +32,7 @@ cmake -DCMAKE_BUILD_TYPE=Debug ..
 ```
 in "build" or a different directory (e.g. "build-debug").
 
-After compiling, you can verify that all is working as expected by running our units tests with make test.
+After compiling, you can verify that all is working as expected by running our units tests with ``make test``.`You can install the library system-wide with ``make install`` (be sure to set the correct ``CMAKE_INSTALL_PREFIX`` before).
 
 ## Getting started
 
