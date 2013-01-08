@@ -1,6 +1,6 @@
 ## Download
 
-Download a [released distribution package](https://octomap.svn.sourceforge.net/svnroot/octomap/tags/), or clone the latest development version from our git repository with:
+Download a [released source package](https://github.com/OctoMap/octomap/tags), or clone the latest development version from our git repository with:
 ```
 git clone git://github.com/OctoMap/octomap.git
 ```
