@@ -61,3 +61,5 @@ The result is a ".binvox" file. You can verify the overall correctness of scale 
 With binvox2bt you can create a binary (occupied / free, remainder is unknown) octree. The option --mark-free will mark all freespace, otherwise it's "unknown". binvox2bt will also output the smallest voxel resolution, so you might have to go back to the previous step to adjust <numvoxels>. Setting the bounding box with {{{--bb xmin ymin zmin xmax ymax zmax}}} to the bounding box printed by the binvox tool (extended by a small margin) reduces the size of the resulting binary tree. Verify the resulting .bt file in octovis.
 
 After converting your 3D data to a binvox file, you can create an Octree map from it by running our tool "binvox2bt". 
+
+_(Authors: Stefan Osswald & Armin Hornung)_
