@@ -49,7 +49,7 @@ Useful workflows for some 3D editors:
 
 
 ## Voxelizing VRML97 in binvox
-Run binvox on the exported VRML file. Recommended options:
+Run [binvox](http://www.cs.princeton.edu/~min/binvox) on the exported VRML file. Recommended options:
  * -e exact carving gives best results, but results e.g. in hollow walls (no room for compression in the octree)
  * otherwise try a combination of -c and / or -v. This might or might not work for some meshes
  * -fit gives the smallest bounding box fit
@@ -58,7 +58,7 @@ Run binvox on the exported VRML file. Recommended options:
 The result is a ".binvox" file. You can verify the overall correctness of scale with the output "bounding box: [...]" (should be correct in meters).
 
 ## Converting a binvox file to an OcTree 
-With binvox2bt you can create a binary (occupied / free, remainder is unknown) octree. The option --mark-free will mark all freespace, otherwise it's "unknown". binvox2bt will also output the smallest voxel resolution, so you might have to go back to the previous step to adjust <numvoxels>. Setting the bounding box with {{{--bb xmin ymin zmin xmax ymax zmax}}} to the bounding box printed by the binvox tool (extended by a small margin) reduces the size of the resulting binary tree. Verify the resulting .bt file in octovis.
+With binvox2bt you can create a binary (occupied / free, remainder is unknown) octree. The option `--mark-free` will mark all freespace, otherwise it's "unknown". binvox2bt will also output the smallest voxel resolution, so you might have to go back to the previous step to adjust <numvoxels>. Setting the bounding box with `--bb xmin ymin zmin xmax ymax zmax` to the bounding box printed by the binvox tool (extended by a small margin) reduces the size of the resulting binary tree. Verify the resulting .bt file in octovis.
 
 After converting your 3D data to a binvox file, you can create an Octree map from it by running our tool "binvox2bt". 
 
