@@ -13,7 +13,7 @@ NODE x y z roll pitch yaw
 x y z
 [...]
 ```
-The keyword ``NODE`` is followed by the 6D pose of the laser origin of the 3D scan (roll, pitch, and yaw angles are around the axes x, y, z respectively). After a ``NODE``-line, the laser endpoints of the scan originating at that scan node are listed as 3D points, in the coordinate frame of the scan node. The next ``NODE`` keyword specifies the start of a new 3D scan. Lines starting with '#' or empty lines are ignored.
+The keyword ``NODE`` is followed by the 6D pose of the laser origin of the 3D scan (coordinates are regarded as SI units: meter for translation & rad for angles. x points forward, y left, z up. roll, pitch, and yaw angles are around the axes x, y, z respectively). After a ``NODE``-line, the laser endpoints of the scan originating at that scan node are listed as 3D points, in the coordinate frame of the scan node. The next ``NODE`` keyword specifies the start of a new 3D scan. Lines starting with '#' or empty lines are ignored. 
 
 Our tool "log2graph" converts these plain-text log files into a binary scan graph file, which can be directly opened and converted in the viewer "octovis", or converted to an octree map from the command line with "graph2tree". 
 
