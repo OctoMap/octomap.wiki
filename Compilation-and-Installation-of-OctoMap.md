@@ -36,5 +36,5 @@ After compiling, you can verify that all is working as expected by running our u
 
 ## Getting started
 
-Jump right in and have a look at the example src/octomap/simple.cpp or start the 3D viewer ``bin/octovis``. You will find an example scan to load at src/examples/scan.dat.bz2 (please bunzip2 it first). More datasets
+Jump right in and have a look at the example src/octomap/simple.cpp or start the 3D viewer ``bin/octovis``. You will find an example scan to load at octomap/share/data/scan.dat.bz2 (please bunzip2 it first). More datasets
 are available in our [dataset repository](http://ais.informatik.uni-freiburg.de/projects/datasets/octomap/). Please refer to our [online API documentation](http://octomap.github.com/octomap/doc/) for further details.
