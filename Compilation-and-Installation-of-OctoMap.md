@@ -31,6 +31,8 @@ Note: Work in progress.
 brew install cmake doxygen libqglviewer
 ```
 
+### First Build
+
 Build the complete project by creating a "build" directory, changing into it and running cmake:
 ```
 mkdir build
