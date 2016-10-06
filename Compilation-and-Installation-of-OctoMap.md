@@ -17,11 +17,12 @@ To build the OctoMap libraries, you need a current version of GCC (tested with 4
 
 You can either install libQGLViewer as a system-wide package (libqglviewer-qt4-dev in Ubuntu), or use the version we provide in the "external" directory. If the CMake compilation can't find an installed qglviewer, it will automatically compile our supplied version and link against it. For building the GUI, you need to make sure that qmake for Qt4 is used (``qmake -v``). If yours is set to Qt3 in Ubuntu, you can change it to qmake-qt4 by running ``sudo update-alternatives --config qmake`` after installing the dependencies below.
 
-All dependencies for the library and viewer on Ubuntu can be met by running:
+All dependencies for the library and viewer on Ubuntu 12.04 can be met by running:
 ```
 sudo apt-get install build-essential cmake doxygen libqt4-dev \
 	libqt4-opengl-dev libqglviewer-qt4-dev
 ```
+Note: On Ubuntu 14.04 the last package should be "libqglviewer-dev" and on 16.04 it is "libqglviewer-dev-qt4".
 
 ### Mac OS Prerequisites
 
