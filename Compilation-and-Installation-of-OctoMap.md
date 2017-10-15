@@ -20,9 +20,9 @@ You can either install libQGLViewer as a system-wide package (libqglviewer-qt4-d
 All dependencies for the library and viewer on Ubuntu 12.04 can be met by running:
 ```
 sudo apt-get install build-essential cmake doxygen libqt4-dev \
-	libqt4-opengl-dev libqglviewer-qt4-dev
+	libqt4-opengl-dev libqglviewer-dev-qt4
 ```
-Note: On Ubuntu 14.04 the last package should be "libqglviewer-dev" and on 16.04 it is "libqglviewer-dev-qt4".
+Note: For older version of Ubuntu, the last package name is `libqglviewer-dev` or `libqglviewer-qt4-dev` instead.
 
 ### Mac OS Prerequisites
 
