@@ -2,7 +2,7 @@
 
 Download a [released source package](https://github.com/OctoMap/octomap/tags), or clone the latest development version from our git repository with:
 ```
-git clone git://github.com/OctoMap/octomap.git
+git clone git@github.com:OctoMap/octomap.git
 ```
 Older releases are generally available as tags at https://github.com/OctoMap/octomap/tags.
 
